@@ -44,7 +44,20 @@ What real-world problem does your project want to solve?
 ---
 
 ## 🧠 Logic Plan  
-Describe your program’s logic:  
+
+The program will begin by loading the patient information stored in a JSON file. It will allow the user to search for a patient using their Patient ID or name. Once the patient is found, the program will display their personal information and medical history, including visit dates, diagnoses, treatments, doctor’s names, and notes. It will organize the records according to each patient’s checkup history so doctors can easily review previous visits and monitor their progress. If the patient cannot be found, the system will display a message saying that no records were found.
+
+Program Flow:
+
+- Start the program.
+- Load patient records from the JSON file.
+- Ask the user to enter a Patient ID or name.
+- Search for the matching patient record.
+  - If found:
+    - Display the patient’s information.
+    - Display the patient’s medical history and checkup records.
+  - If not found, display a “Patient not found” message.
+- End the program.
 
 ### Pseudocode  
 
