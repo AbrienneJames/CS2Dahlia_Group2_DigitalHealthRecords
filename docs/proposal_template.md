@@ -1,15 +1,12 @@
 # 📌 Project Proposal (Draft)
 
 ## 📝 Project Title  
-*Enter your initial project title here.*  
+**Electronic Medical Records**
 
 ---
 
 ## 🔍 Problem Statement  
-What real-world problem does your project want to solve?  
-- Describe the issue or need you identified.  
-- Explain why this problem is relevant and worth solving.  
-- Relate the problem to the dataset you selected (e.g., hospital, ecommerce, students, etc.).  
+As the modern world continues to change and revolve, accidents and the need for a stronger hospital foundation becomes a need. Things can easily go haywire when data piles up and remains messy--eventually leading to the collapse of previous comprehended information and the slow moving of things that are expected to be progressive around the hospital. We need to give patients the right service through an enhanced, more organized, active, and accessible medical records that can be updated every checkup, hence the creation of a Health Record that revolves around the digital world. 
 
 ---
 
@@ -34,12 +31,35 @@ What real-world problem does your project want to solve?
 ## ⌨️ Planned Inputs and Outputs  
 
 - **Inputs**  
-  - What kind of data will the user provide (if any)?  
-  - Example: student ID, date range, product name  
+  The user needs to provide the following information for each patient:
+- patient_id
+- name
+- age
+- gender
+- visits
 
-- **Outputs**  
-  - What kind of results will your program display?  
-  - Example: class averages, top products, weather summary  
+Each medical visit must contain:
+- visit_date
+- diagnosis
+- treatment
+- doctor
+- notes
+
+- **Outputs**
+- The values
+
+  
+- patient_id: [value]
+- name: [value]
+- age: [value]
+- gender: [value]
+- visits: [value]
+
+  - visit_date: [value]
+    - diagnosis: [value]
+    - treatment: [value]
+    - doctor: [value]
+    - notes: [value]
 
 ---
 
