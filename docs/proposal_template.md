@@ -14,24 +14,20 @@ What real-world problem does your project want to solve?
 ---
 
 ## 🎯 Project Objectives  
-Write at least **2–3 clear objectives** your project aims to achieve. Example:  
-- Objective 1: To analyze and summarize data from the chosen JSON dataset.  
-- Objective 2: To help users gain meaningful insights (e.g., averages, trends, patterns).  
-- Objective 3: To practice JSON handling and Python programming concepts.  
+- Objective 1: To organize and manage patient records which enhances the ability to comprehend and apply the JSON datset.
+- Objective 2: To analyze patient data and identify common medical conditions, allowing the recognition of patterns and trends in the data.
+- Objective 3: To track patient’s medical visits, diagnoses, and treatments that tests the real-world application of Python coding and concepts through a simple JSON file. 
 
 ---
 
 ## ⚙️ Planned Features  
-Your program must have **at least 5 features (minimum)**.  
-We have provided **2 starter ideas** for each dataset — you must design **at least 3 additional features**.  
 
-- Feature 1: *(Starter idea)*  
-- Feature 2: *(Starter idea)*  
-- Feature 3: *(Your own idea)*  
-- Feature 4: *(Your own idea)*  
-- Feature 5: *(Your own idea)*  
+- Feature 1: **Patient Search** - Search for patients using their ID or name. 
+- Feature 2: **Medical History** - View a patient’s previous diagnoses and treatments. 
+- Feature 3: **Visit Tracker** - Count and display each patient’s medical visits.  
+- Feature 4: **Diagnosis Statistics** - Count the most common diagnoses.
+- Feature 5: **Average Visits** - Calculate the average number of medical visits per patient
 
-*(You may add more features if you like.)*  
 
 ---
 
@@ -51,16 +47,40 @@ We have provided **2 starter ideas** for each dataset — you must design **at l
 Describe your program’s logic:  
 
 ### Pseudocode  
-Write your steps in plain English. Example:  
-Load JSON file
-Display menu of features
-If user chooses "1", compute average grade per student
-If user chooses "2", list all borrowed books
-Repeat until user exits program
+
+```
+START
+             // Retrieve the JSON file
+             LOAD AND DECODE "patients. json" INTO raw_data
+             DECODE raw_data INTO patients_array
+             // Process every record in the list
+             ITERATE THROUGH EACH record IN patients_array
+
+              OUTPUT "patient_id: " + record. pati
+              OUTPUT "name: " + record. name
+              OUTPUT "age: " + record. age
+              OUTPUT "gender: " + record. gender
+              OUTPUT "visits:"
+
+              // Process every entry inside the i
+              ITERATE THROUGH EACH item IN record.visits
+          
+                OUTPUT "  - visit_date: " + item.visit_date
+                OUTPUT "    diagnosis: " + item.diagnosis
+                OUTPUT "    treatment: " + item.treatment
+                OUTPUT "    doctor: " + item.doctor
+                OUTPUT "    notes: " + item.notes
+           
+           
+              END ITERATE
+
+          END ITERATE
+END
+```
 
 
 ### Flowchart  
-Attach or draw a flowchart showing how the program will work.  
+<img width="340" height="606" alt="Screenshot 2026-12-07 at 10 02 05 PM" src="https://github.com/user-attachments/assets/f8e894bb-c05d-4ea1-8655-ecc09590c28e" />
 
 ---
 
