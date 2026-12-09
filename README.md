@@ -12,7 +12,7 @@ This repository serves as our STARTER TEMPLATE for the Yearlong Programming Proj
 ## Introduction:
 Our project shows a proposal about the chosen JSON dataset about medical records. It displays the several features and flow of the program as a code takes place, simply fixing and solving real-world problems such as unorganized data and haywire information that is rooted from not using the Medical Health Records.
 
-##  Getting Started
+##  Steps
 - We forked this repository.
 - Opened the datasets in the `/data` folder to explore the contents.
 - Follow the proposal template
