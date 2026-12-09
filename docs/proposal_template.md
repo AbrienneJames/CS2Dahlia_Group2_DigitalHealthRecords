@@ -119,6 +119,6 @@ END
 
 ## 📂 GitHub Repository Link  
 Paste your GitHub repository link here:  
-`[https://github.com/username/project-proposal](https://github.com/AbrienneJames/CS2Dahlia_Group2_DigitalHealthRecords)`  
+`[(https://github.com/AbrienneJames/CS2Dahlia_Group2_DigitalHealthRecords)]`  
 
 ---
